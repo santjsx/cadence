@@ -39,7 +39,9 @@ jobs:
           fi
 
       - name: Run unit tests & build APKs
-        run: gradle --no-daemon testDebugUnitTest assembleDebug assembleRelease
+        run: |
+          gradle --no-daemon testDebugUnitTest assembleDebug
+          gradle --no-daemon assembleRelease
 
       - name: Package APK artifacts
         run: |
