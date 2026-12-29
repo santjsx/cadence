@@ -216,6 +216,10 @@
       font-size: 13px;
       font-weight: 600;
       letter-spacing: -0.01em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
       transition: opacity 160ms ease, transform 180ms var(--spring);
     }
     .nav-cta:hover { opacity: 0.88; }
@@ -1195,7 +1199,7 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Toggle color theme" title="Toggle theme">
           <svg id="theme-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
         </button>
-        <button type="button" class="nav-cta" id="open-src-1">Get Android</button>
+        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="nav-cta">Download APK</a>
       </div>
     </div>
   </header>
@@ -1214,12 +1218,16 @@
         <h1>2027,<br />measured<br />honestly.</h1>
         <p class="hero-copy">A quiet habit instrument built around eight daily actions, four weighted pillars, and math that refuses to hide a blind spot.</p>
         <div class="hero-actions">
-          <a href="#field" class="btn-primary">Explore the Year</a>
+          <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            <span>Download APK</span>
+          </a>
           <button type="button" class="btn-text" id="open-src-2">
-            <span>Kotlin &amp; Compose Source</span>
+            <span>Source &amp; Build</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </button>
         </div>
+        <div class="mono" style="margin-top:12px;font-size:12px;color:var(--ink-3);">v1.0.0 · 2.3 MB · Android 8.0+ (API 26)</div>
 
         <div class="hero-stats">
           <div>
@@ -1445,10 +1453,13 @@
     <!-- FINAL QUIET CALL TO ACTION -->
     <section class="final-cta reveal">
       <h2>Built to run quietly all year.</h2>
-      <p>Download the Android APK directly from GitHub Releases or inspect the Kotlin &amp; Compose source.</p>
-      <div style="display:inline-flex;flex-wrap:wrap;gap:12px;justify-content:center;">
-        <a href="https://github.com/santjsx/2027/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-primary">Download Release APK</a>
-        <a href="https://github.com/santjsx/2027" target="_blank" rel="noopener noreferrer" class="btn-text">View Source on GitHub</a>
+      <p>Direct download for Android 8.0+ (v1.0.0 · 2.3 MB) — no account or store required.</p>
+      <div style="display:inline-flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;">
+        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+          <span>Download 2027-release.apk</span>
+        </a>
+        <a href="https://github.com/santjsx/2027/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-text">Release notes</a>
       </div>
     </section>
   </main>
@@ -1468,7 +1479,7 @@
         </button>
       </div>
       <p style="margin:0;font-size:13.5px;line-height:1.55;color:var(--ink-2);">
-        Download the latest installable Android APK (API 26+) from GitHub Releases, or clone the Kotlin &amp; Jetpack Compose repository to build locally.
+        Download the installable Android APK (API 26+, v1.0.0 · 2.3 MB) directly, or clone the Kotlin &amp; Jetpack Compose repository to build locally.
       </p>
       <div class="code">
         <div>git clone https://github.com/santjsx/2027.git</div>
@@ -1477,7 +1488,7 @@
       </div>
       <div class="modal-actions">
         <button type="button" class="btn-sm" id="copy-btn">Copy Clone</button>
-        <a href="https://github.com/santjsx/2027/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-sm pri" style="display:inline-flex;align-items:center;">Releases APK</a>
+        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-sm pri" style="display:inline-flex;align-items:center;">Download APK</a>
       </div>
     </div>
   </div>
