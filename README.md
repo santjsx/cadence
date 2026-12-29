@@ -1,15 +1,15 @@
-# 2027
+# Cadence
 
-Minimal, offline-first **2027 habit instrument** for Android (Kotlin, Jetpack Compose, Glance) paired with a live product site.
+A minimal, offline-first **daily habit instrument** for Android (Kotlin, Jetpack Compose, Glance) built to work in **any year**, including leap years.
 
-- **Website:** https://santjsx.github.io/2027/
-- **Releases (APK):** https://github.com/santjsx/2027/releases/latest
-- **Repository:** https://github.com/santjsx/2027
+- **Website:** https://santjsx.github.io/cadence/
+- **Direct APK Download:** https://github.com/santjsx/cadence/releases/latest/download/cadence-release.apk
+- **Releases:** https://github.com/santjsx/cadence/releases/latest
 
 ## Core System
 - **Four Weighted Pillars:** Mind `20%` (capped 100%), Body `20%` (uncapped), Career `50%` (uncapped), AI Arsenal `10%` (monthly milestone, excluded from Daily Pulse & weekly scores).
 - **Green Day:** `≥ 5 of 8` daily habits completed.
-- **Exact 2027 Calendar Math:** Non-leap year (`365` days), February has `4` exact weeks, partial Week 5 blocks scale pro-rata with unrounded `Double` intermediates.
+- **Any-Year & Leap-Year Math:** Dynamic `365` / `366`-day calendars, exact February `28` / `29` handling, pro-rata partial Week 5 blocks, unrounded `Double` intermediates, and cross-year streaks.
 - **8-State Pace-Adjusted Grading:** `Not Started` → `Missed Week` → `Superhuman` → `Overachiever` → `Target Achieved` → `Strong` → `On Track` → `Work Hard` (red pillar alerts remain visible even in Superhuman months).
 
 ## Tech Stack
@@ -19,11 +19,11 @@ Minimal, offline-first **2027 habit instrument** for Android (Kotlin, Jetpack Co
 
 ## Build & Test
 ```bash
-git clone https://github.com/santjsx/2027.git
-cd 2027
+git clone https://github.com/santjsx/cadence.git
+cd cadence
 gradle testDebugUnitTest assembleDebug assembleRelease
 ```
 
 ## CI & Deployment
-- **`.github/workflows/android.yml`** — Runs JUnit 4 scoring tests, builds `2027-release.apk` & `2027-debug.apk`, uploads build artifacts, and publishes tagged GitHub Releases (`v*`).
+- **`.github/workflows/android.yml`** — Runs JUnit 4 scoring tests, builds `cadence-release.apk` & `cadence-debug.apk`, uploads build artifacts, and publishes tagged GitHub Releases (`v*`).
 - **`.github/workflows/pages.yml`** — Deploys `website/` directly to GitHub Pages.

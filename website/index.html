@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2027 Tracker — The 365-Day Habit Instrument</title>
-  <meta name="description" content="A calm, local-first Android habit instrument for 2027 with weighted pillars, pace-adjusted grading, a 365-day ledger, and Jetpack Glance widgets." />
+  <title>Cadence — Daily Habit Instrument</title>
+  <meta name="description" content="A calm, local-first Android habit instrument built for any year with weighted pillars, pace-adjusted grading, leap-year accuracy, and Jetpack Glance widgets." />
   <style>
     /* =====================================================================
        DESIGN SYSTEM — OLED BLACK × WARM PAPER
@@ -590,7 +590,7 @@
     }
 
     /* =====================================================================
-       SECTION 01 — SIGNATURE 365-DAY 2027 FIELD
+       SECTION 01 — SIGNATURE YEAR DOT FIELD
        ===================================================================== */
     .field-head {
       display: flex;
@@ -1184,11 +1184,11 @@
           <circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="2.4" />
           <path d="M10 2.5 A7.5 7.5 0 1 1 3.1 13" fill="none" stroke="var(--green)" stroke-width="2.4" stroke-linecap="round" />
         </svg>
-        <span>2027 Tracker</span>
+        <span>Cadence</span>
       </a>
 
       <nav class="nav-links" aria-label="Sections">
-        <a href="#field">365 Days</a>
+        <a href="#field">Year Field</a>
         <a href="#pillars">Pillars</a>
         <a href="#grading">Grading</a>
         <a href="#guide">How to Use</a>
@@ -1199,7 +1199,7 @@
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Toggle color theme" title="Toggle theme">
           <svg id="theme-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
         </button>
-        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="nav-cta">Download APK</a>
+        <a href="https://github.com/santjsx/cadence/releases/latest/download/cadence-release.apk" download="cadence-release.apk" class="nav-cta">Download APK</a>
       </div>
     </div>
   </header>
@@ -1213,12 +1213,12 @@
           <span class="sep"></span>
           <span>Offline-First</span>
           <span class="sep"></span>
-          <span>2027</span>
+          <span>Any Year</span>
         </div>
-        <h1>2027,<br />measured<br />honestly.</h1>
+        <h1>Every day,<br />measured<br />honestly.</h1>
         <p class="hero-copy">A quiet habit instrument built around eight daily actions, four weighted pillars, and math that refuses to hide a blind spot.</p>
         <div class="hero-actions">
-          <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-primary">
+          <a href="https://github.com/santjsx/cadence/releases/latest/download/cadence-release.apk" download="cadence-release.apk" class="btn-primary">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
             <span>Download APK</span>
           </a>
@@ -1227,7 +1227,7 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
           </button>
         </div>
-        <div class="mono" style="margin-top:12px;font-size:12px;color:var(--ink-3);">v1.0.0 · 2.3 MB · Android 8.0+ (API 26)</div>
+        <div class="mono" style="margin-top:12px;font-size:12px;color:var(--ink-3);">v1.1.0 · Android 8.0+ (API 26)</div>
 
         <div class="hero-stats">
           <div>
@@ -1240,7 +1240,7 @@
           </div>
           <div>
             <div class="h-stat-val tnum" id="stat-year">5.2%</div>
-            <div class="h-stat-lbl">Of 2027 elapsed</div>
+            <div class="h-stat-lbl">Of year elapsed</div>
           </div>
         </div>
       </div>
@@ -1272,7 +1272,7 @@
         <div class="habit-rows" id="habit-rows" role="group" aria-label="Interactive daily habits"></div>
 
         <div class="inst-foot">
-          <span>Synced with 365-day field &amp; widgets</span>
+          <span>Synced with year field &amp; widgets</span>
           <button type="button" id="reset-demo" style="font-weight:600;color:var(--ink-2);">Reset</button>
         </div>
       </div>
@@ -1280,16 +1280,16 @@
 
     <hr class="rule" />
 
-    <!-- SECTION 01: UNIQUE SIGNATURE — LIVE 365-DAY 2027 DOT FIELD -->
+    <!-- SECTION 01: UNIQUE SIGNATURE — LIVE YEAR DOT FIELD -->
     <section id="field" class="reveal">
       <div class="field-head">
         <div>
-          <div class="kicker">01 · The 2027 Field</div>
+          <div class="kicker">01 · The Year Field</div>
           <h2>Every day has a place.</h2>
-          <p class="lead">Three hundred sixty-five fixed days. February stays four clean weeks. Partial Week 5 blocks scale pro-rata with unrounded precision.</p>
+          <p class="lead">Built for any calendar year. Leap years expand February to 29 days automatically, and partial Week 5 blocks scale pro-rata with unrounded precision.</p>
         </div>
         <div class="field-inspector">
-          <div class="field-ins-month" id="ins-month">January 2027</div>
+          <div class="field-ins-month" id="ins-month">January</div>
           <div class="field-ins-meta" id="ins-meta">31 days · 5 wks (W5 = 3d)</div>
         </div>
       </div>
@@ -1452,43 +1452,43 @@
 
     <!-- FINAL QUIET CALL TO ACTION -->
     <section class="final-cta reveal">
-      <h2>Built to run quietly all year.</h2>
-      <p>Direct download for Android 8.0+ (v1.0.0 · 2.3 MB) — no account or store required.</p>
+      <h2>Built to run quietly every year.</h2>
+      <p>Direct download for Android 8.0+ (v1.1.0) — no account or store required.</p>
       <div style="display:inline-flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;">
-        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-primary">
+        <a href="https://github.com/santjsx/cadence/releases/latest/download/cadence-release.apk" download="cadence-release.apk" class="btn-primary">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-          <span>Download 2027-release.apk</span>
+          <span>Download cadence-release.apk</span>
         </a>
-        <a href="https://github.com/santjsx/2027/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-text">Release notes</a>
+        <a href="https://github.com/santjsx/cadence/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-text">Release notes</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>2027 Tracker</span>
-    <span class="mono">API 26+ · <a href="https://github.com/santjsx/2027" target="_blank" rel="noopener noreferrer">github.com/santjsx/2027</a></span>
+    <span>Cadence</span>
+    <span class="mono">API 26+ · <a href="https://github.com/santjsx/cadence" target="_blank" rel="noopener noreferrer">github.com/santjsx/cadence</a></span>
   </footer>
 
   <!-- SOURCE MODAL -->
   <div class="backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title">
     <div class="modal">
       <div class="modal-head">
-        <div class="modal-title" id="m-title">2027 Tracker · Android</div>
+        <div class="modal-title" id="m-title">Cadence · Android</div>
         <button type="button" class="theme-btn" id="close-m" aria-label="Close">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
         </button>
       </div>
       <p style="margin:0;font-size:13.5px;line-height:1.55;color:var(--ink-2);">
-        Download the installable Android APK (API 26+, v1.0.0 · 2.3 MB) directly, or clone the Kotlin &amp; Jetpack Compose repository to build locally.
+        Download the installable Android APK (API 26+, v1.1.0) directly, or clone the Kotlin &amp; Jetpack Compose repository to build locally.
       </p>
       <div class="code">
-        <div>git clone https://github.com/santjsx/2027.git</div>
-        <div style="margin-top:6px;">cd 2027</div>
+        <div>git clone https://github.com/santjsx/cadence.git</div>
+        <div style="margin-top:6px;">cd cadence</div>
         <div style="margin-top:6px;">gradle testDebugUnitTest assembleRelease</div>
       </div>
       <div class="modal-actions">
         <button type="button" class="btn-sm" id="copy-btn">Copy Clone</button>
-        <a href="https://github.com/santjsx/2027/releases/latest/download/2027-release.apk" download="2027-release.apk" class="btn-sm pri" style="display:inline-flex;align-items:center;">Download APK</a>
+        <a href="https://github.com/santjsx/cadence/releases/latest/download/cadence-release.apk" download="cadence-release.apk" class="btn-sm pri" style="display:inline-flex;align-items:center;">Download APK</a>
       </div>
     </div>
   </div>
@@ -1535,7 +1535,7 @@
       }, { threshold: 0.14 });
       document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-      // Live 2027 Habit State (Jan 19)
+      // Live Habit State (Jan 19)
       const INITIAL_HABITS = [
         { id: 'walk', name: '20-min Walk', freq: '7/wk', done: true },
         { id: 'attn', name: 'Attention', freq: '7/wk', done: true },
@@ -1549,10 +1549,12 @@
       let habits = INITIAL_HABITS.map((h) => ({ ...h }));
       let prevCount = 4;
 
-      // Exact 2027 non-leap calendar metadata
+      // Dynamic calendar metadata (leap-year aware)
+      const isLeap = (y) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+      const ACTIVE_YEAR = new Date().getFullYear();
       const MONTHS = [
         { name: 'January', short: 'Jan', days: 31 },
-        { name: 'February', short: 'Feb', days: 28 },
+        { name: 'February', short: 'Feb', days: isLeap(new Date().getFullYear()) ? 29 : 28 },
         { name: 'March', short: 'Mar', days: 31 },
         { name: 'April', short: 'Apr', days: 30 },
         { name: 'May', short: 'May', days: 31 },
@@ -1590,7 +1592,7 @@
               cls.push('today');
               if (todayGreen) cls.push('green');
             }
-            dots += `<span class="${cls.join(' ')}" title="${m.short} ${d}, 2027"></span>`;
+            dots += `<span class="${cls.join(' ')}" title="${m.short} ${d}"></span>`;
           }
           const dim = hoveredMonth !== null && hoveredMonth !== mi;
           return `
@@ -1608,7 +1610,7 @@
           const mi = Number(btn.dataset.m);
           btn.addEventListener('mouseenter', () => {
             hoveredMonth = mi;
-            insMonth.textContent = `${MONTHS[mi].name} 2027`;
+            insMonth.textContent = `${MONTHS[mi].name} ${ACTIVE_YEAR}`;
             insMeta.textContent = monthMetaText(MONTHS[mi]);
             yearGrid.querySelectorAll('.m-block').forEach((b) => {
               b.classList.toggle('dim', Number(b.dataset.m) !== mi);
@@ -1617,7 +1619,7 @@
           btn.addEventListener('click', () => {
             hoveredMonth = hoveredMonth === mi ? null : mi;
             const show = hoveredMonth === null ? 0 : hoveredMonth;
-            insMonth.textContent = `${MONTHS[show].name} 2027`;
+            insMonth.textContent = `${MONTHS[show].name} ${ACTIVE_YEAR}`;
             insMeta.textContent = monthMetaText(MONTHS[show]);
             yearGrid.querySelectorAll('.m-block').forEach((b) => {
               b.classList.toggle('dim', hoveredMonth !== null && Number(b.dataset.m) !== hoveredMonth);
@@ -1626,7 +1628,7 @@
         });
         yearGrid.onmouseleave = () => {
           hoveredMonth = null;
-          insMonth.textContent = 'January 2027';
+          insMonth.textContent = `January ${ACTIVE_YEAR}`;
           insMeta.textContent = monthMetaText(MONTHS[0]);
           yearGrid.querySelectorAll('.m-block').forEach((b) => b.classList.remove('dim'));
         };
@@ -1864,7 +1866,7 @@
 
       const copyBtn = document.getElementById('copy-btn');
       copyBtn.addEventListener('click', () => {
-        navigator.clipboard?.writeText('git clone https://github.com/santjsx/2027.git').catch(() => {});
+        navigator.clipboard?.writeText('git clone https://github.com/santjsx/cadence.git').catch(() => {});
         copyBtn.textContent = 'Copied';
         setTimeout(() => { copyBtn.textContent = 'Copy Clone'; }, 1400);
       });

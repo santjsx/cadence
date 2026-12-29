@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "17"
@@ -44,44 +44,43 @@ jobs:
       - name: Package APK artifacts
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/2027-release.apk
-          cp app/build/outputs/apk/debug/app-debug.apk dist/2027-debug.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/cadence-release.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/cadence-debug.apk
           ls -lh dist/
 
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: 2027-android-apks
+          name: cadence-android-apks
           path: dist/*.apk
 
       - name: Create GitHub Release on tag push
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          name: "2027 Tracker ${{ github.ref_name }}"
+          name: "Cadence ${{ github.ref_name }}"
           draft: false
           prerelease: false
           files: |
-            dist/2027-release.apk
-            dist/2027-debug.apk
+            dist/cadence-release.apk
+            dist/cadence-debug.apk
           body: |
-            ## 2027 Tracker ${{ github.ref_name }}
+            ## Cadence ${{ github.ref_name }}
 
-            Initial native Android release reproducing the **Apple HIG Liquid Glass** UI/UX, micro-interactions, and exact 2027 scoring engine.
+            Rebranded from *2027 Tracker* to **Cadence** — a timeless, year-agnostic habit instrument that works in **any calendar year** (including leap years).
 
-            ### Highlights
-            - **Today View:** Activity Pulse ring with odometer digit roll & Green Day wave ripple, self-drawing checkmarks, 7-day recessed strip, habit streaks, and quick Matiks shortcut.
-            - **Month View:** Interactive Dot Matrix with sticky habit & `Done` tally columns, pro-rata Weeks accordion (Feb = 4 exact weeks, partial Week 5 scaling), and Pace Curve (`100%` target & `0.5×` amber keep-up floor).
-            - **Year View:** Interactive 12-month Canvas bar chart linked to the Monthly Ledger and 2×2 pillar summary cards.
-            - **AI Arsenal:** Monthly 10% milestone switch (future-locked, excluded from Daily Pulse), 20-tool progress bar, live search, filters, and tool editor.
-            - **Honest Grading Engine:** Unrounded `Double` precision across all 8 priority-ordered grade states (`Not Started` through `Superhuman`), preserving red pillar alerts even in Superhuman months.
-            - **Platform Integrations:** Offline Room DB + DataStore, Hilt DI, WorkManager nightly reminders (`02:00 AM` grace cutoff), Jetpack Glance 2×2 & 4×2 home widgets, JSON/CSV backup & restore via SAF, OLED Black & Warm Paper themes, and 3-slide interactive onboarding.
+            ### What's New
+            - **Renamed to Cadence:** Clean app name, Android package (`com.cadence.app`), database (`cadence.db`), DataStore (`cadence_prefs`), and repository (`santjsx/cadence`).
+            - **Works in Every Year:** Removed all hardcoded `2027` limits across `ScoringEngine`, `SeedPresets`, `TrackerViewModel`, `GlanceWidgets`, and UI screens.
+            - **Full Leap-Year Accuracy:** Dynamic February `28`/`29` day calculation (`365` or `366` days per year), leap-year Week 5 handling, and cross-year green-day & habit streaks.
+            - **Year Switcher:** Step backward or forward across any year directly from the Year screen.
+            - **Live Device Date by Default:** Uses your actual date and `02:00 AM` grace cutoff automatically.
 
             ### Downloads
-            - **`2027-release.apk`** — Shrunk, R8-optimized APK for Android 8.0+ (API 26+).
-            - **`2027-debug.apk`** — Unminified debug build.
+            - **`cadence-release.apk`** — Shrunk, R8-optimized APK for Android 8.0+ (API 26+).
+            - **`cadence-debug.apk`** — Unminified debug build.
 
-            > **Note on signing:** When no custom release keystore is configured in CI, `2027-release.apk` is signed with the default debug certificate so you can sideload and test immediately.
+            > **Note on signing:** When no custom release keystore is configured in CI, `cadence-release.apk` is signed with the default debug certificate so you can sideload and install immediately.
 
             ### Website
-            https://santjsx.github.io/2027/
+            https://santjsx.github.io/cadence/

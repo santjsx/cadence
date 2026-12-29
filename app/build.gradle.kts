@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.tracker2027"
+    namespace = "com.cadence.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.tracker2027"
+        applicationId = "com.cadence.app"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
