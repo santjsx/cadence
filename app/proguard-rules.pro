@@ -1,0 +1,8 @@
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keepclassmembers class kotlinx.serialization.** { *; }
+-keepclassmembers class com.tracker2027.core.domain.** { *; }
+-keep class com.tracker2027.core.domain.** { *; }
+-keep class com.tracker2027.core.export.** { *; }
+-keep class com.tracker2027.widget.** { *; }
+-dontwarn java.lang.instrument.ClassFileTransformer
+-dontwarn sun.misc.Unsafe

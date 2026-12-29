@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">2027 Tracker</string>
+    <string name="widget_small_label">2027 Daily Pulse (2×2)</string>
+    <string name="widget_medium_label">2027 Week Strip (4×2)</string>
+    <string name="reminder_channel_name">Nightly Check-In</string>
+    <string name="reminder_channel_desc">Single calm reminder for your 10-second nightly check-in.</string>
+</resources>
